@@ -1,497 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#2c3fef" />
-    <link rel="apple-touch-icon" href="/src/images/tabicon.svg">
-    <!-- Primary Meta Tags -->
-    <title>Portfolio, Kartal Yunus EMRE, I'm a Full Stack Developer.</title>
-    <meta name="title" content="Portfolio, Kartal Yunus EMRE, I'm A Full Stack Developer.">
-    <meta name="description"
-        content="During my bachelor Multimedia & Communication technology I learned Front & Backend development,with a touch of UX & UI. Right now I'm studing to get my AWS Cloud Practitioner certification.">
 
-    <!-- Open Graph / Facebook -->
+    <title>Kartal Yunus Emre — Test Automation Engineer</title>
+    <meta name="description" content="Test Automation Engineer at FPS Finance (via Cegeka). Proficient in Selenium, Playwright, Java, and CI/CD. Passionate about quality assurance and continuous learning.">
+    <meta name="google-site-verification" content="B7JyxRWKbhDPBE0B0xfXKTbESmgmqapTzUEtp0-qwrY" />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://kartaly-e.github.io/">
-    <meta property="og:title" content="Portfolio, Kartal Yunus EMRE, I'm A Full Stack Developer.">
-    <meta property="og:description"
-        content="During my bachelor Multimedia & Communication technology I learned Front & Backend development,with a touch of UX & UI. Right now I'm studing to get my AWS Cloud Practitioner certification.">
-    <meta property="og:image" content="/src/images/profile.jpg">
+    <meta property="og:title" content="Kartal Yunus Emre — Test Automation Engineer">
+    <meta property="og:description" content="Test Automation Engineer at FPS Finance (via Cegeka). Proficient in Selenium, Playwright, Java, and CI/CD.">
+    <meta property="og:image" content="/src/images/linkedin-profile.jpg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://kartaly-e.github.io/">
-    <meta property="twitter:title" content="Portfolio, Kartal Yunus EMRE, I'm A Full Stack Developer.">
-    <meta property="twitter:description"
-        content="During my bachelor Multimedia & Communication technology I learned Front & Backend development,with a touch of UX & UI. Right now I'm studing to get my AWS Cloud Practitioner certification.">
-    <meta property="twitter:image" content="/src/images/profile.jpg">
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!-- google-site-verification -->
-    <meta name="google-site-verification" content="B7JyxRWKbhDPBE0B0xfXKTbESmgmqapTzUEtp0-qwrY" />
+    <meta property="twitter:title" content="Kartal Yunus Emre — Test Automation Engineer">
+    <meta property="twitter:description" content="Test Automation Engineer at FPS Finance (via Cegeka). Proficient in Selenium, Playwright, Java, and CI/CD.">
+    <meta property="twitter:image" content="/src/images/linkedin-profile.jpg">
 
     <link rel="icon" href="/src/images/tabicon.svg">
-
-    <style amp-custom>
-        html {
-            scroll-behavior: smooth
-        }
-
-        ::selection {
-            color: #fff;
-            background: #2c3fef
-        }
-
-        body {
-            margin: 0;
-            font-family: 'Roboto', sans-serif;
-            border-bottom: 5px solid #2c3fef;
-            min-height: calc(100vh - 5px)
-        }
-
-        svg:hover {
-            fill: #2c3fef
-        }
-
-        a {
-            text-decoration: none;
-            color: #000
-        }
-
-        a:hover {
-            color: #2c3fef
-        }
-
-        .color-1 {
-            color: #2c3fef
-        }
-
-        .color-2 {
-            background-color: #2c3fef;
-            color: #f5f5f5;
-            padding: 0 5px
-        }
-
-        .color-3 {
-            text-decoration: underline;
-            text-decoration-color: #2c3fef
-        }
-
-        .external-link {
-            color: #2c3fef
-        }
-
-        .external-link-2 {
-            color: #000;
-            text-decoration: underline;
-            font-weight: 700
-        }
-
-        .external-link-2:hover {
-            color: #2c3fef
-        }
-
-        .fade-in {
-            -webkit-animation: fadein 2s;
-            -moz-animation: fadein 2s;
-            -ms-animation: fadein 2s;
-            -o-animation: fadein 2s;
-            animation: fadein 2s
-        }
-
-        @keyframes fadein {
-            from {
-                opacity: 0
-            }
-
-            to {
-                opacity: 1
-            }
-        }
-
-        @-moz-keyframes fadein {
-            from {
-                opacity: 0
-            }
-
-            to {
-                opacity: 1
-            }
-        }
-
-        @-webkit-keyframes fadein {
-            from {
-                opacity: 0
-            }
-
-            to {
-                opacity: 1
-            }
-        }
-
-        @-ms-keyframes fadein {
-            from {
-                opacity: 0
-            }
-
-            to {
-                opacity: 1
-            }
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin: 3rem
-        }
-
-        nav .logo {
-            font-weight: 900
-        }
-
-        nav .links a {
-            font-weight: 700
-        }
-
-        nav .links a:first-child {
-            margin-right: 20px
-        }
-
-        nav>.icons>a>svg {
-            height: 20px;
-            width: 20px;
-            vertical-align: middle
-        }
-
-        nav>.icons>a:lnth-child(2)>svg {
-            margin-bottom: 2px
-        }
-
-        nav .icons a:first-child,
-        nav .icons a:nth-child(2) {
-            margin-right: 20px
-        }
-
-        #btnScrollToTop {
-            text-align: center;
-            font-size: x-large;
-            position: fixed;
-            bottom: 50px;
-            right: 50px;
-            background-color: #2c3fef;
-            border: 0;
-            border-radius: 1rem;
-            width: 70px;
-            height: 70px;
-            color: #fff;
-            font-weight: 900;
-            opacity: 0
-        }
-
-        #btnScrollToTop.btn-active {
-            animation-duration: 2s;
-            animation-name: fadein;
-            opacity: 1
-        }
-
-        .basics {
-            width: auto;
-            margin: auto;
-            display: flex;
-            flex-direction: row;
-            margin-top: 2rem;
-            max-width: 1000px;
-            height: 50vh
-        }
-
-        .basics div {
-            padding: 1rem;
-            max-width: 500px;
-            margin-top: auto;
-            margin-bottom: auto
-        }
-
-        .button-link {
-            background-color: #000009;
-            padding: .9rem 2rem;
-            border: 0;
-            border-radius: 5px;
-            margin: 5px 10px 10px 0
-        }
-
-        .button-link:hover {
-            background-color: #2c3fef;
-            cursor: pointer
-        }
-
-        .button-link {
-            font-weight: bolder;
-            color: #f5f5f5
-        }
-
-        .basics>amp-img {
-            height: 400px;
-            width: 270px;
-            max-width: 300px;
-            margin: auto
-        }
-
-        .certification {
-            display: flex;
-            justify-content: center;
-            height: 50vh
-        }
-
-        .work {
-            margin: auto
-        }
-
-        .work-title {
-            margin-bottom: 5rem
-        }
-
-        h2 {
-            text-align: center
-        }
-
-        .projects {
-            width: 100%
-        }
-
-        .project {
-            margin: 2rem;
-            margin-left: auto;
-            margin-right: auto;
-            padding: 1rem;
-            height: auto;
-            max-height: 350px;
-            min-height: 320px;
-            max-width: 1000px;
-            position: relative;
-            background-color: #f3f3f3;
-            border: 1px solid #f3f3f3;
-            border-bottom: 2px solid #2c3fef;
-            border-radius: 5px 5px 0 0;
-            display: flex
-        }
-
-        .project>img {
-            border-top-left-radius: 5px;
-            border-top-right-radius: 5px;
-            background-color: #f3f3f3;
-            width: 50%;
-            height: auto;
-            object-fit: contain;
-            object-fit: fit;
-            object-position: top center
-        }
-
-        .project-content {
-            margin: 5px 15px 10px;
-            width: 50%;
-            position: relative
-        }
-
-        .project-icons img {
-            max-height: 2rem;
-            width: auto;
-            margin-right: .5rem
-        }
-
-        .project-content button {
-            position: absolute;
-            bottom: 10px;
-            left: 0
-        }
-
-        .project-title {
-            font-weight: 700;
-            font-size: large;
-            padding: 5px 5px 5px 0
-        }
-
-        .project-text>strong {
-            font-size: large
-        }
-
-        .contact {
-            margin: 5rem 0 10rem;
-            display: flex;
-            flex-direction: row;
-            justify-content: center;
-            text-align: center;
-            height: 50vh;
-            align-items: center
-        }
-
-        .contact-title {
-            text-align: right;
-            font-weight: 900;
-            font-size: 80px;
-            width: 50%
-        }
-
-        .contact-content {
-            width: 50%;
-            text-align: left
-        }
-
-        .contact-content>div {
-            padding: 15px;
-            vertical-align: middle
-        }
-
-        .contact-content>div>a {
-            font-size: 20px;
-            margin-left: 20px;
-            display: flex
-        }
-
-        .contact-content>div>a>svg {
-            height: 24px;
-            width: 24px;
-            margin-right: 20px
-        }
-
-        #error {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center
-        }
-
-        #error svg {
-            max-width: 600px;
-            width: 100%
-        }
-
-        @media(max-width:600px) {
-            .project-content {
-                margin: 0
-            }
-
-            nav {
-                margin: 2rem .8rem;
-                font-size: small
-            }
-
-            nav .icons a:nth-child(3) {
-                margin-right: 0
-            }
-        }
-
-        @media(max-width:750px) {
-            .basics {
-                flex-direction: column;
-                margin: 2rem;
-                height: auto
-            }
-
-            .basics div {
-                margin-top: 2rem;
-                margin-bottom: 2rem
-            }
-
-            .project {
-                display: block;
-                height: auto;
-                max-height: none;
-                margin: 0 auto;
-                margin-top: 2rem
-            }
-
-            .project-content {
-                width: 100%
-            }
-
-            .project>img {
-                width: 100%
-            }
-
-            .project-content button {
-                position: static
-            }
-        }
-
-        @media(max-width:800px) {
-            .contact {
-                flex-direction: column
-            }
-
-            .contact-title {
-                font-size: 50px;
-                text-align: center;
-                width: 100%
-            }
-
-            .contact-content {
-                margin-top: 2rem;
-                width: 100%
-            }
-
-            .contact-content>div {
-                padding: 10px 5px
-            }
-
-            .contact-content>div>a {
-                font-size: 15px;
-                text-align: center;
-                display: block
-            }
-
-            .contact-content>div>a>svg {
-                margin-right: 10px
-            }
-        }
-
-        @media(max-width:1000px) {
-            .projects {
-                flex-flow: row wrap;
-                justify-content: center
-            }
-        }
-    </style>
-    <script async src="https://cdn.ampproject.org/v0.js"></script>
+    <link rel="apple-touch-icon" href="/src/images/tabicon.svg">
     <link rel="stylesheet" href="/src/css/main.css">
-
     <link rel="manifest" href="manifest.webmanifest">
 </head>
-
 <body>
     <nav>
         <div class="logo">
-            <a href="/" title="Kartal Yunus Emre says Welcome">KY<span class="color-1">E</span></a>
+            <a href="/" title="Kartal Yunus Emre">KY<span class="color-1">E</span></a>
+        </div>
+        <div class="links">
+            <a href="#experience" role="link">EXPERIENCE</a>
         </div>
         <div class="icons">
             <a href="https://github.com/KartalY-E" title="Github" role="link">
-                <svg xmlns="https://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                    <path
-                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
                 </svg>
             </a>
-            <a href="https://linkedin.com/in/yunus-emre-kartal-31979b199" title="LinkedIn" role="link">
-                <svg xmlns="https://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
-                    <path
-                        d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z" />
+            <a href="https://www.linkedin.com/in/yunus-emre-kartal/" title="LinkedIn" role="link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z" />
                 </svg>
-                <a href="/src/documents/yunus-emre-kartal-cv.pdf" download title="Download my CV">
-                    <svg width="24" height="24" xmlns="https://www.w3.org/2000/svg" fill-rule="evenodd"
-                        clip-rule="evenodd">
-                        <path
-                            d="M3 24h19v-23h-1v22h-18v1zm17-24h-18v22h18v-22zm-1 1h-16v20h16v-20zm-2 16h-12v1h12v-1zm0-3h-12v1h12v-1zm0-3h-12v1h12v-1zm-7.348-3.863l.948.3c-.145.529-.387.922-.725 1.178-.338.257-.767.385-1.287.385-.643 0-1.171-.22-1.585-.659-.414-.439-.621-1.04-.621-1.802 0-.806.208-1.432.624-1.878.416-.446.963-.669 1.642-.669.592 0 1.073.175 1.443.525.221.207.386.505.496.892l-.968.231c-.057-.251-.177-.449-.358-.594-.182-.146-.403-.218-.663-.218-.359 0-.65.129-.874.386-.223.258-.335.675-.335 1.252 0 .613.11 1.049.331 1.308.22.26.506.39.858.39.26 0 .484-.082.671-.248.187-.165.322-.425.403-.779zm3.023 1.78l-1.731-4.842h1.06l1.226 3.584 1.186-3.584h1.037l-1.734 4.842h-1.044z" />
-                    </svg>
-                </a>
+            </a>
+            <a href="/src/documents/CV_yunus_emre_kartal.pdf" download title="Download my CV">
+                <svg width="24" height="24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd">
+                    <path d="M3 24h19v-23h-1v22h-18v1zm17-24h-18v22h18v-22zm-1 1h-16v20h16v-20zm-2 16h-12v1h12v-1zm0-3h-12v1h12v-1zm0-3h-12v1h12v-1zm-7.348-3.863l.948.3c-.145.529-.387.922-.725 1.178-.338.257-.767.385-1.287.385-.643 0-1.171-.22-1.585-.659-.414-.439-.621-1.04-.621-1.802 0-.806.208-1.432.624-1.878.416-.446.963-.669 1.642-.669.592 0 1.073.175 1.443.525.221.207.386.505.496.892l-.968.231c-.057-.251-.177-.449-.358-.594-.182-.146-.403-.218-.663-.218-.359 0-.65.129-.874.386-.223.258-.335.675-.335 1.252 0 .613.11 1.049.331 1.308.22.26.506.39.858.39.26 0 .484-.082.671-.248.187-.165.322-.425.403-.779zm3.023 1.78l-1.731-4.842h1.06l1.226 3.584 1.186-3.584h1.037l-1.734 4.842h-1.044z" />
+                </svg>
+            </a>
         </div>
     </nav>
     <main class="fade-in">
-        <section class="construction">
-            <h2>This page is under construction</h2>
-            <img src="src/images/undraw_under_construction_-46-pa.svg" alt="">
+        <!-- ABOUT -->
+        <section id="about" class="basics">
+            <div>
+                <h1>Yunus Emre Kartal</h1>
+                <p class="subtitle color-1">Test Automation Engineer</p>
+                <p>Test Automation Engineer at FPS Finance (via Cegeka), committed to delivering high-quality software releases. Proficient in Selenium, Playwright, Gherkin, and Java, with hands-on experience in creating and executing automated test scripts, analyzing results, and reporting defects. A collaborative team player with a strong passion for continuous learning and professional growth.</p>
+                <a href="/src/documents/CV_yunus_emre_kartal.pdf" download>
+                    <button class="button-link">Download CV</button>
+                </a>
+            </div>
+            <img src="src/images/linkedin-profile.jpg" alt="Yunus Emre Kartal" class="profile-img">
         </section>
 
+        <!-- EXPERIENCE -->
+        <section id="experience">
+            <h2>Experience</h2>
+            <div class="timeline">
+                <div class="timeline-card">
+                    <div class="timeline-content">
+                        <h3>Test Automation Engineer</h3>
+                        <h4>FPS Finance — Customs and Excise (via Cegeka)</h4>
+                        <span class="date">Nov 2024 – Present</span>
+                        <p>Develop and maintain automated UI and API test suites using Playwright with Java. Ensure test coverage, traceability, and reporting via Jira, Xray, and Confluence. Collaborate closely with developers and analysts in an agile environment to improve feedback cycles and product quality.</p>
+                        <div class="tech-tags">
+                            <span>Playwright</span>
+                            <span>Selenium</span>
+                            <span>Java</span>
+                            <span>Cucumber</span>
+                            <span>Jira Xray</span>
+                            <span>Confluence</span>
+                            <span>Jenkins</span>
+                            <span>GitLab</span>
+                            <span>XML</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-content">
+                        <h3>Test Automation Engineer</h3>
+                        <h4>Equans (via CTG)</h4>
+                        <span class="date">Aug 2024 – Nov 2024</span>
+                        <p>Introduced test automation to the team by setting up a C# Selenium framework integrated with Azure DevOps. Worked with developers to define testable components and optimize regression testing. Improved release confidence and overall testing efficiency.</p>
+                        <div class="tech-tags">
+                            <span>Selenium</span>
+                            <span>C#</span>
+                            <span>Azure DevOps</span>
+                            <span>Postman</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-content">
+                        <h3>Test Automation Engineer</h3>
+                        <h4>FPS Finance — GAPD (via CTG)</h4>
+                        <span class="date">Apr 2022 – Aug 2024</span>
+                        <p>Ensured quality and reliability of two cadastral-related projects. Designed and executed automated test scripts and Gherkin scenarios based on acceptance criteria. Collaborated with development teams to identify and resolve defects. Reported testing progress and risks to stakeholders.</p>
+                        <div class="tech-tags">
+                            <span>Selenium</span>
+                            <span>Java</span>
+                            <span>Cucumber</span>
+                            <span>JUnit</span>
+                            <span>Jira Xray</span>
+                            <span>Confluence</span>
+                            <span>Jenkins</span>
+                            <span>GitLab</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION & CERTIFICATIONS -->
+        <section id="education">
+            <h2>Education &amp; Certifications</h2>
+            <div class="edu-card">
+                <h3>Bachelor in Multimedia &amp; Creative Technologies</h3>
+                <h4>Karel de Grote University</h4>
+                <span class="date">Feb 2016 – Jul 2020</span>
+                <p>Bachelor's degree focusing on the intersection of creativity and technology. Developed strong skills in web development, interactive media, and digital design through a hands-on, project-based approach.</p>
+                <div class="tech-tags">
+                    <span>PHP</span>
+                    <span>Laravel</span>
+                    <span>React</span>
+                    <span>Vue</span>
+                    <span>Git</span>
+                    <span>SQL</span>
+                    <span>C#</span>
+                    <span>Python</span>
+                    <span>UX/UI</span>
+                </div>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+                            <rect x="1" y="5" width="30" height="22" rx="4" fill="#005EB8"/>
+                            <text x="16" y="20" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">ISTQB</text>
+                        </svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4>ISTQB Certified Tester</h4>
+                        <p>Foundation Level v4.0</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+                            <polygon points="16,1 29,8.5 29,23.5 16,31 3,23.5 3,8.5" fill="#FF9900"/>
+                            <text x="16" y="20" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">AWS</text>
+                        </svg>
+                    </div>
+                    <div class="cert-info">
+                        <h4>AWS Certified Cloud Practitioner</h4>
+                        <p>Cloud fundamentals certification</p>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
+    <footer>
+        <div class="footer-content">
+            <span>&copy; 2026 Yunus Emre Kartal</span>
+            <div class="footer-links">
+                <a href="https://github.com/KartalY-E" target="_blank" rel="noopener" title="GitHub">GitHub</a>
+                <a href="https://www.linkedin.com/in/yunus-emre-kartal/" target="_blank" rel="noopener" title="LinkedIn">LinkedIn</a>
+                <a href="/src/documents/CV_yunus_emre_kartal.pdf" download title="CV">CV</a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="btnScrollToTop" aria-label="Scroll to top">↑</button>
+
+    <script src="/src/js/up.js"></script>
+</body>
 </html>
