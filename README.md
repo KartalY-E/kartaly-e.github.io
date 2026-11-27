@@ -8,8 +8,9 @@ Personal portfolio for **Kartal Yunus Emre**, hosted free with [GitHub Pages](ht
 
 - `index.html` — the single-page portfolio
 - `404.html` — styled error page
-- `assets/style.css` and `assets/script.js` — styling and small interactions
-- `src/images/` and `src/documents/` — existing profile photos, project screenshots and CV
+- `src/css/main.css` and `src/js/up.js` — styling and small interactions
+- `src/images/` and `src/documents/` — profile photo and CV
+- `manifest.webmanifest` and `icons/` — PWA metadata and icons
 
 ## Local preview
 
@@ -21,4 +22,4 @@ Then open http://localhost:8000/.
 
 ## Deployment
 
-GitHub Pages serves the `main` branch from the repository root. Pushing to `main` publishes the change automatically — no build step and no hosting bill.
+GitHub Pages is configured to serve the `construction` branch from the repository root. `main` is kept in sync so the source stays easy to find. No build step and no hosting bill.
