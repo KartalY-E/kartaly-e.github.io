@@ -18,23 +18,25 @@ CSS lives in external `src/css/main.css` (loaded by both pages). No inline style
 
 ## No build step
 
-This is raw HTML/CSS/JS. No `package.json`, no bundler, no CI, no README. Deploy by pushing to the default branch — GitHub Pages serves the root automatically.
+This is raw HTML/CSS/JS. No `package.json`, no bundler, no CI, no README. Deploy by pushing to `construction` — GitHub Pages is configured to serve that branch from the repository root.
 
 ## Key conventions
 
-- Accent color: `#2c3fef`
-- Profile image: `src/images/linkedin-profile.jpg` (used as `<img>` with `class="profile-img"`, circular via CSS `border-radius: 50%`)
-- CV: `/src/documents/CV_yunus_emre_kartal.pdf` — referenced 3× in `index.html` (nav download, about section button, footer link)
+- Accent color: `#2c3fef`; bright accent `#7b92ff`; ink background `#080d16`
+- Profile image: `src/images/linkedin-profile.jpg` (used as `<img class="profile-img">`, circular via CSS `border-radius: 50%`)
+- CV: `/src/documents/CV_yunus_emre_kartal.pdf` — referenced 3× in `index.html` (nav icon, hero button, footer link)
 - Scroll-to-top button (`#btnScrollToTop`), visibility toggled by `src/js/up.js`
+- `src/js/up.js` also handles sticky nav, reveal animations, footer year and copy-email feedback
 - Nav icons: GitHub → LinkedIn → CV download (3 siblings)
-- `404.html` nav links use `/#experience` (root-relative); `index.html` uses `#experience`
+- `404.html` nav links use `/#experience`; `index.html` uses `#experience`
+- Current role facts: Test Automation Engineer at FPS Finance — Customs and Excise via Cegeka (Nov 2024 – Present); earlier roles at Equans via CTG and FPS Finance — GAPD via CTG
 
 ## Accessibility
 
-- Decorative SVGs (nav icons, contact bar icons) should have `aria-hidden="true"`
+- Decorative SVGs (nav icons, cert icons) have `aria-hidden="true"`
 - Don't use `role="link"` on `<a>` tags — it's redundant and creates screen reader noise
-- No visible focus indicators in CSS — consider adding `:focus-visible` styles
-- Profile `<img>` has descriptive `alt`; cert SVG icons have no alt text (decorative)
+- `:focus-visible` styles are defined in CSS — keep visible focus indicators
+- Profile `<img>` has descriptive `alt`; cert SVG icons are decorative
 
 ## Assets
 
@@ -46,4 +48,4 @@ This is raw HTML/CSS/JS. No `package.json`, no bundler, no CI, no README. Deploy
 
 ## Deployment
 
-GitHub Pages auto-deploys from the default branch. Verify at https://kartaly-e.github.io/ after push.
+GitHub Pages serves the `construction` branch. Verify at https://kartaly-e.github.io/ after push.

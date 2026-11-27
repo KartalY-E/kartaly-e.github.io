@@ -2,11 +2,11 @@
   "name": "Portfolio, Kartal Yunus Emre",
   "short_name": "Kartal Yunus Emre",
   "theme_color": "#2c3fef",
-  "background_color": "#ffffff",
+  "background_color": "#080d16",
   "display": "standalone",
   "scope": "/",
   "start_url": "/index.html",
-  "description": "Test Automation Engineer at FPS Finance (via Cegeka). Proficient in Selenium, Playwright, Java, and CI/CD.",
+  "description": "Portfolio of Kartal Yunus Emre, Test Automation Engineer at FPS Finance via Cegeka. Playwright, Java, Selenium, C#, Cucumber and quality engineering.",
   "icons": [
     {
       "src": "icons/manifest-icon-192.maskable.png",
